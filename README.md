@@ -1,5 +1,11 @@
 # witcher-2-vr
 
+> ### ⏸️ Paused (2026-11-04)
+>
+> **Paused for now**, so that a few other games get all the time.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **The Witcher 2: Assassins of Kings** (2011, Enhanced Edition), a flat-to-VR modding project. Started 2026-09-13.
 
 | Folder | What lives here |
